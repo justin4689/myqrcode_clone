@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
 * {
   margin: 0;
   padding: 0;
@@ -6,7 +6,7 @@
   list-style: none;
   text-decoration: none;
   color: inherit;
-  font-family: 'Inter', sans-serif;
+  font-family: "Inter", sans-serif;
 }
 
 .card {
@@ -15,6 +15,7 @@
   text-align: center;
 
   position: relative;
+  padding-bottom: 70px;
 }
 
 .avatar {
@@ -55,13 +56,12 @@
   gap: 8px; /* gap-2 */
 
   margin-top: 12px;
-  padding: 10px 30px;
+  padding: 24px;
   border-radius: 9999px; /* rounded-full */
   background-color: white;
   color: black;
   text-decoration: none;
   font-size: 16px;
-  font-weight: 500;
   height: 40px; /* h-10 */
 }
 
@@ -78,10 +78,10 @@
   display: flex;
   flex-direction: column;
   gap: 12px;
-  position: absolute;
-  top: 135%;
-  left: 50%;
-  transform: translate(-50%, -50%);
+  width: calc(100% - 48px);
+  margin: -35px auto 0;
+  position: relative;
+  z-index: 2;
 }
 
 .accordion-item {
@@ -103,8 +103,6 @@
   font-size: 14px;
   color: #333;
 }
-
-
 
 .accordion-button svg {
   width: 20px;
@@ -184,5 +182,4 @@
   display: block;
   background-color: rgb(247, 244, 244);
   border-radius: 8px;
- 
 }
