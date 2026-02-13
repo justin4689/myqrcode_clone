@@ -15,7 +15,7 @@
   text-align: center;
 
   position: relative;
-  padding-bottom: 70px;
+  padding-bottom: 62px;
 }
 
 .avatar {
@@ -31,11 +31,10 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transform: scale(1.1);
-  transform-origin: center;
+  transform: scale(1.3);
+  transform-origin: top;
   display: block;
   border-radius: 50%;
-  transform: scale(1.2); /* mets 1.05, 1.15, 1.2... */
 }
 
 .card h4 {
@@ -89,6 +88,10 @@
   border-radius: 12px;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
   overflow: hidden;
+}
+
+.accordion-title {
+ font-size: 18px;
 }
 
 .accordion-button {
@@ -147,6 +150,16 @@
     0.1
   ); /* couleur de fond (light-grey-70) */
   color: #858383; /* couleur du SVG (text-grey) */
+}
+
+
+.accordion-text {
+    font-size: 14px;
+    color: #000 !important;
+}
+.icon-title {
+  font-size: 16px;
+  font-weight: 600;
 }
 
 .accordion-header {
